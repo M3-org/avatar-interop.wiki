@@ -1,4 +1,4 @@
-# Animation
+# Animation samples
 
 
 ### Webaverse
@@ -45,6 +45,19 @@ Genesis NFT from HEAT DAO
 
 
 </details>
+
+---
+
+### Mixamo
+
+
+<details>
+  <summary>Why is it interesting?</summary>
+  
+
+
+</details>
+
 
 ---
 
