@@ -1,5 +1,4 @@
-# Wearables
-
+Adding sample files to various wearables for testing wearable interop, feel free to pick off the shelf for use in collaborative projects.
 
 - Notes: https://hackmd.io/@xr/wearables1
 
