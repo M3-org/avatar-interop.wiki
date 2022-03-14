@@ -1,7 +1,4 @@
-# Animation samples
-
-
-### Webaverse
+## Webaverse
 
 ![](https://i.imgur.com/Cx4qeDl.jpg)
 
@@ -15,7 +12,7 @@ Since the project is fully open source it can serve as a great reference client 
 
 ---
 
-### Cryptovoxels
+## Cryptovoxels
 
 ![blender_XxFjw4wn0u](https://user-images.githubusercontent.com/32600939/158277501-84df74ee-81f4-4fb5-86e2-511dac0031d0.png)
 
@@ -32,7 +29,7 @@ Since the project is fully open source it can serve as a great reference client 
 
 ---
 
-### HEAT DATA
+## HEAT DATA
 
 Genesis NFT from HEAT DAO
 
@@ -48,7 +45,7 @@ Genesis NFT from HEAT DAO
 
 ---
 
-### Mixamo
+## Mixamo
 
 
 <details>
@@ -61,7 +58,7 @@ Genesis NFT from HEAT DAO
 
 ---
 
-### Tools
+## Tools
 
 - FreeMoCap
   - Website: https://github.com/freemocap/freemocap
