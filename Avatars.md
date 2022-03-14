@@ -1,4 +1,4 @@
-## Avatars
+Adding avatars to use in collaborative projects, feel free to pick one off the shelf.
 
 **Notes**
 
