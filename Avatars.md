@@ -38,6 +38,7 @@ All assets are licensed with the Creative Commons Attribution-ShareAlike 4.0 Int
 
 ### JanusWeb Screens
 
+Flying screens good for lofi video streaming avatar or 2D pfp, like a flat screen version of a floating TV head. Good option for companions or web clients. Inspired by the show Invader Zim.
 
 
 ![](https://i.imgur.com/5LuYDvd.png)
@@ -48,8 +49,6 @@ All assets are licensed with the Creative Commons Attribution-ShareAlike 4.0 Int
 <details>
   <summary>Why is it interesting?</summary>
   
-Flying screens good for lofi video streaming avatar or 2D pfp placeholder. Good option for companions or web clients. Inspired by the show Invader Zim.
-
 
 </details>
 
@@ -69,22 +68,23 @@ Flying screens good for lofi video streaming avatar or 2D pfp placeholder. Good 
 
 </details>
 
+- [Download x-bot](https://github.com/M3-org/avatar-interop/raw/main/avatars/xbot.fbx) (FBX)
+- [Download y-bot](https://github.com/M3-org/avatar-interop/raw/main/avatars/ybot.fbx) (FBX)
+
 ---
 
 ### Marker Man
 
 ![](https://i.imgur.com/K6PDeto.png)
 
-
-
 <details>
   <summary>Why is it interesting?</summary>
   
-
 Downloaded from Mixamo. Virtual character that represents a real person at a movie studio with motion capture markers attached to them. Its familiar visual language that helps us to explain virtual production concepts with content captured from inside VR.
 
-
 </details>
+
+- [Download here](https://github.com/M3-org/avatar-interop/raw/main/avatars/markerman_T-Pose.fbx) (FBX)
 
 ---
 
@@ -104,6 +104,8 @@ TV head avatar that can be used for any 2D pfp NFT to have a body. Sprite shapek
 
 </details>
 
+- [Download TVhead](https://github.com/M3-org/avatar-interop/raw/main/avatars/tvhead/mf_tvhead.vrm) (VRM)
+- [Download TVhead](https://github.com/M3-org/avatar-interop/raw/main/avatars/tvhead/TVheadMETAFACTORY_Final_Optimized.fbx) (FBX)
 
 ---
 
@@ -147,8 +149,12 @@ They're also setup in an interesting way on the Larva Labs website where you pro
 
 ![](https://i.imgur.com/mUC7irp.png)
 
-
 </details>
+
+- Download Meebit #09842
+  - [VRM](https://github.com/M3-org/avatar-interop/raw/main/avatars/meebits/meebit_09842.vrm)
+  - [FBX](https://github.com/M3-org/avatar-interop/raw/main/avatars/meebits/meebit_09842.fbx)
+  - [GLB](https://github.com/M3-org/avatar-interop/raw/main/avatars/meebits/meebit_09842.glb)
 
 ---
 
@@ -162,8 +168,6 @@ They're also setup in an interesting way on the Larva Labs website where you pro
 <details>
   <summary>Why is it interesting?</summary>
   
-
-
 </details>
 
 
@@ -184,6 +188,8 @@ They're also setup in an interesting way on the Larva Labs website where you pro
 
 </details>
 
+
+
 ---
 
 ### Super Yetis
@@ -197,23 +203,17 @@ They're also setup in an interesting way on the Larva Labs website where you pro
   <summary>Why is it interesting?</summary>
   
 
-
 </details>
 
 ---
 
 ### Metaani
 
-
-
 ![](https://i.imgur.com/FxwZgWb.png)
-
-
 
 <details>
   <summary>Why is it interesting?</summary>
   
-
 
 </details>
 
@@ -242,10 +242,9 @@ Traveled through space and time to remain forever on the blockchain. The very fi
 <details>
   <summary>Why is it interesting?</summary>
   
-
-
 </details>
 
+- [Download Orion](https://github.com/M3-org/avatar-interop/raw/main/avatars/Avatar_Orion.vrm) (VRM)
 
 #### Cool Loops and Cool Fries
 
@@ -260,9 +259,9 @@ CryptoAvatars id 7 and 19
 <details>
   <summary>Why is it interesting?</summary>
   
-
-
 </details>
+
+
 
 ---
 
