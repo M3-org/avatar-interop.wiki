@@ -267,6 +267,7 @@ CryptoAvatars id 7 and 19
 
 ### CloneX
 
+![image](https://user-images.githubusercontent.com/32600939/160177743-3d7f34ef-cd54-4f65-8883-cb121d3758ee.png)
 
 
 <details>
