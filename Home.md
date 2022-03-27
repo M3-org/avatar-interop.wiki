@@ -2,8 +2,11 @@ Welcome to the avatar-interop wiki! You can think of this as a hackerspace stora
 
 ## Avatars
 
+![image](https://user-images.githubusercontent.com/32600939/160177448-b6ac1984-11f2-4a8c-808c-3f273eb1b173.png)
+
 
 ## Animations
+
 
 
 
