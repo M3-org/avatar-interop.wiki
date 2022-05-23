@@ -109,6 +109,17 @@ TV head avatar that can be used for any 2D pfp NFT to have a body. Sprite shapek
 
 ---
 
+### Neon Peeps
+
+![PureRef_ZIqP9XelmJ](https://user-images.githubusercontent.com/32600939/169752889-fdfebe1b-07e9-4850-8d82-057914885800.png)
+
+<details>
+  <summary>Why is it interesting?</summary>
+
+</details>
+
+---
+
 ### Ready Player Me
 
 ![](https://i.imgur.com/6DEagXw.png)
