@@ -9,12 +9,15 @@ Adding avatars to use in collaborative projects, feel free to pick one off the s
 
 **Where to get avatars?**
 
-- https://readyplayer.me/
-- https://vroid.com/en/studio
-- https://www.100avatars.com/
+- https://readyplayer.me/ - (not VRM, non-commercial)
+- https://vroid.com/en/studio - (VRM, recommended)
+  - https://hub.vroid.com/en/ - (the "sketchfab" of VRMs)
+- https://www.100avatars.com/  - (free CC0 avatars here)
 - https://vrm.dev/en/vrm_applications/#platform-for-3d-models
 - https://gitlab.com/s-ilent/SCSS/-/wikis/Other/Avatar-Models
-- https://hackmd.io/@XR/nftavatars
+- https://hackmd.io/@XR/nftavatars - Links for various NFT 3D avatar projects
+- https://studio.chainrunners.xyz/xr/1 - CC0 3D avatars (glb, .blend, .vrm)
+- https://booth.pm - biggest indie marketplace
 
 > If making one, also check out https://github.com/M3-org/git-gud for a quest :eyes: 
 
